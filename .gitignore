@@ -1,0 +1,6 @@
+node_modules/ 
+backend/Data/*.index 
+backend/Data/*.index 
+__pycache__/ 
+__pycache__/ 
+*.pyc 
